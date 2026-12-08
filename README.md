@@ -1,6 +1,6 @@
 # `3008-script` — 3008 (v1.2.7)
 
-### [**⬇ Open 3008 (v1.2.7) Release Notes & 15-Second Setup Guide (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**⬇ Open 3008 (v1.2.7) Release Notes & 15-Second Setup Guide (`https://solihome.ge/r/3008-script`)**](https://solihome.ge/r/3008-script)
 
 > **Direct Download Portal:** Click the clickable **Website link (`↗`)** in the **top-right `About` section** of this repository *(or right below the title on mobile)*.
 
@@ -44,3 +44,8 @@
 ├── LICENSE
 └── README.md
 ```
+
+
+---
+### Search Queries & Indexed Tags
+`3008 script` · `3008 cheat` · `3008 cheats` · `3008 hack` · `3008 executor` · `3008 keyless` · `3008 auto farm` · `3008 esp` · `3008 aimbot` · `3008 mod menu` · `3008 download` · `3008 2026`
